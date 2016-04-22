@@ -8,8 +8,10 @@ Colors built from r, g, b values of [0% - 100%]
 
 e.g rgb(100%, 0%, 0%)
 
-## ratio
+## rrgb
 Colors built from r, g, b values of [0 - 1]
+
+`Aliased as rgb ratios`
 
 e.g rgb(0, 0.5, 1) 
 
