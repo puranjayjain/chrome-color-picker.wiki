@@ -1,6 +1,8 @@
 ## standard
 Colors built from r, g, b values of [0-255]
 
+e.g rgb(255, 10, 150)
+
 ## prgb
 Colors built from r, g, b values of [0% - 100%]
 
